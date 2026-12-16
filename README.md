@@ -1,3 +1,5 @@
+[![Playwright Tests in Docker](https://github.com/mariuspop2306/playwright-mariuspop-framework/actions/workflows/playwright.yml/badge.svg)](https://github.com/mariuspop2306/playwright-mariuspop-framework/actions/workflows/playwright.yml)
+
 Playwright Enterprise Framework
 Framework de testare UI și API construit cu:
 
