@@ -1,5 +1,5 @@
 import { test as base, request as playwrightRequest } from '@playwright/test';
-import { PageManager } from '@pages/PageManager';
+import { PageManager } from '../page-objects/PageManager';
 
 // Define the custom fixtures for the test suite
 type MyFixtures = {

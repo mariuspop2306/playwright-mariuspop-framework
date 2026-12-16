@@ -1,9 +1,11 @@
-version: '3.8'
 
 services:
   playwright-tests:
+    image: playwright-framework
     # Build the image from the current directory's Dockerfile
     build: .
+    env_file:
+      - .env
     container_name: playwright-mariuspop-runner
     
     # Mount the local playwright-report directory to persist test reports outside the container
