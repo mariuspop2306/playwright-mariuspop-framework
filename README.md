@@ -10,7 +10,7 @@ UI and API test automation framework for [saucedemo.com](https://www.saucedemo.c
 - Custom Fixtures
 - GitHub Actions
 - Docker
-
+ 
 ## Features
 
 - ✅ UI Tests
